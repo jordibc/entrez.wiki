@@ -1,4 +1,4 @@
-Entrez is a simple Python interface to query the biological databases kept at the NCBI. It uses the Entrez Programming Utilities (E-utilities), nine server-side programs that access the Entrez query and database system at the National Center for Biotechnology Information (NCBI).
+**Entrez** is a simple Python interface to query the biological databases kept at the NCBI. It uses the Entrez Programming Utilities (E-utilities), nine server-side programs that access the Entrez query and database system at the National Center for Biotechnology Information (NCBI).
 
 The interface is in the file `entrez.py`. It contains:
 
